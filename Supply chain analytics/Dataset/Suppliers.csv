@@ -1,0 +1,13 @@
+supplier_id,supplier_name,supplier_region,supplier_rating
+SU001,Apex Supplies,South,4.6
+SU002,BlueRiver Trading,West,4.0
+SU003,Central Components,East,3.1
+SU004,Delta Wholesale,West,3.5
+SU005,Evergreen Distributors,West,4.9
+SU006,FastTrack Imports,South,3.3
+SU007,Global Source Co,South,3.7
+SU008,Horizon Parts,West,5.0
+SU009,Indus Merchants,West,3.9
+SU010,Jupiter Supply,North,4.3
+SU011,Keystone Products,West,3.8
+SU012,Metro Procurement,East,4.3

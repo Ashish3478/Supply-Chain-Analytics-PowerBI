@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,warehouse_region,warehouse_city
+WH01,Pune Central,West,Pune
+WH02,Mumbai Hub,West,Mumbai
+WH03,Delhi North,North,Delhi
+WH04,Bengaluru South,South,Bengaluru
+WH05,Kolkata East,East,Kolkata
